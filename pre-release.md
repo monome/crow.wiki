@@ -40,15 +40,16 @@ help section
 
 # code
 
-- [ ] update `ii` syntax @tehn
+- [x] update `ii` syntax @tehn
+- [ ] update `ii` in max/m4l @dndrks
 - [ ] investigate calibration @tehn @trentgill
 - [ ] midi @trentgill
-
+- [ ] norns ii get functions, w/ section @tehn
 
 # misc
 
 - [ ] hardware test process @tehn
-- [ ] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md @trentgill
+- [x] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md @trentgill
 - [ ] organize repos. maybe split crow max and m4l bits into its own repo. @tehn
 - [ ] development roadmap @trentgill
 - [ ] beta testing? phil, greg, sam @tehn
