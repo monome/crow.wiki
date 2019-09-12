@@ -36,3 +36,4 @@ help section
 
 - [ ] default script ("not confusing" but also "intriguing for a while")
 - [ ] small pack of scripts to include with druid
+- [ ] release norns update with crow support
