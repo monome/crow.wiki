@@ -1,21 +1,21 @@
 # media
 
-- [ ] photos
-- [ ] video
-- [ ] small printed doc explaining default script, with web address for manual
-- [ ] short performance vids
+- [ ] photos @tehn
+- [ ] video @tehn
+- [ ] small printed doc explaining default script, with web address for manual @trentgill
+- [ ] short performance vids @trentgill 
 
 # documentation
 
-this will be on github.com/monome/docs
+this will be on github.com/monome/docs @tehn
 
-overview explanation of functionality / concept. process README into sections.
+overview explanation of functionality / concept. process README into sections. @tehn @dndrks
 
 4 main subsections:
-- [ ] norns: `rising` tutorials (sub-page)
-- [ ] max: .maxhelp is primary documentation. how-to-install doc.
-- [ ] m4l: quick overview of devices, how-to-install
-- [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page)
+- [ ] norns: `rising` tutorials (sub-page) @tehn
+- [ ] max: .maxhelp is primary documentation. how-to-install doc. @dndrks
+- [ ] m4l: quick overview of devices, how-to-install @dndrks
+- [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page) @trentgill
 
 rising tutorials structure:
 1. Setting outputs
@@ -26,27 +26,28 @@ rising tutorials structure:
 (6. Timers) - standalone only
 
 reference section:
-- [ ] bootloader usage
-- [ ] calibration commands
-- [ ] crowlib functions & tables (objects)
+- [ ] bootloader usage @tehn
+- [ ] calibration commands @tehn
+- [ ] crowlib functions & tables (objects) @trentgill
 
 help section
 
 # content
 
-- [ ] default script ("not confusing" but also "intriguing for a while")
-- [ ] small pack of scripts to include with druid
-- [ ] release norns update with crow support
+- [ ] default script ("not confusing" but also "intriguing for a while") @trentgill
+- [ ] small pack of scripts to include with druid @trentgill
+- [ ] release norns update with crow support @tehn
 
 # code
 
-- [ ] investigate calibration
-- [ ] midi
+- [ ] investigate calibration @tehn @trentgill
+- [ ] midi @trentgill
 
 
 # misc
 
-- [ ] hardware test process
-- [ ] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md
-- [ ] organize repos. maybe split crow max and m4l bits into its own repo.
-- [ ] development roadmap
+- [ ] hardware test process @tehn
+- [ ] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md @trentgill
+- [ ] organize repos. maybe split crow max and m4l bits into its own repo. @tehn
+- [ ] development roadmap @trentgill
+- [ ] beta testing? phil, greg, sam @tehn
