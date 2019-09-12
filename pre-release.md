@@ -3,7 +3,7 @@
 - [ ] photos @tehn
 - [ ] video @tehn
 - [ ] small printed doc explaining default script, with web address for manual @trentgill
-- [ ] short performance vids @trentgill 
+- [ ] short performance vids @tehn @trentgill @dndrks
 
 # documentation
 
