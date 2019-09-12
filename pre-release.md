@@ -38,6 +38,11 @@ help section
 - [ ] small pack of scripts to include with druid
 - [ ] release norns update with crow support
 
+# code
+
+- [ ] investigate calibration
+
+
 # misc
 
 - [ ] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md
