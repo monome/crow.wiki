@@ -46,6 +46,7 @@ help section
 
 # misc
 
+- [ ] hardware test process
 - [ ] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md
 - [ ] organize repos. maybe split crow max and m4l bits into its own repo.
 - [ ] development roadmap
