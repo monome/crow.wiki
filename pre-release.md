@@ -14,10 +14,10 @@ overview explanation of functionality / concept. process README into sections.
 4 main subsections:
 - [ ] norns: `rising` tutorials (sub-page)
 - [ ] max: .maxhelp is primary documentation. how-to-install doc.
-- [ ] m4l: quick overview of devices
-- [ ] standalone: mirror `rising` tutorials, explain crow-native metro syntax. it's basically just lua! include how-to ie two-panel terminal with editor+druid. (sub-page)
+- [ ] m4l: quick overview of devices, how-to-install
+- [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page)
 
-Each of the subsections should outline in the order:
+rising tutorials structure:
 1. Setting outputs
 2. Using inputs
 3. Controlling i2c devices
@@ -28,7 +28,7 @@ Each of the subsections should outline in the order:
 reference section:
 - [ ] bootloader usage
 - [ ] calibration commands
-- [ ] crowlib functions & tables(objects)
+- [ ] crowlib functions & tables (objects)
 
 help section
 
