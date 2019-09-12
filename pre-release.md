@@ -15,7 +15,7 @@ overview explanation of functionality / concept. process README into sections. @
 - [ ] norns: `rising` tutorials (sub-page) @tehn
 - [ ] max: .maxhelp is primary documentation. how-to-install doc. @dndrks
 - [ ] m4l: quick overview of devices, how-to-install @dndrks
-- [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page) @trentgill
+- [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page) @trentgill @tehn
 
 rising tutorials structure:
 1. Setting outputs
