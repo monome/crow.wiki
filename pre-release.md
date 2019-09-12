@@ -40,6 +40,7 @@ help section
 
 # code
 
+- [ ] update `ii` syntax @tehn
 - [ ] investigate calibration @tehn @trentgill
 - [ ] midi @trentgill
 
