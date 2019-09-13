@@ -7,7 +7,7 @@
 
 # documentation
 
-this will be on github.com/monome/docs @tehn
+https://github.com/monome/docs/tree/crow/docs/crow
 
 overview explanation of functionality / concept. process README into sections. @tehn @dndrks
 
