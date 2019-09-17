@@ -26,8 +26,8 @@ rising tutorials structure:
 (6. Timers) - standalone only
 
 reference section:
-- [ ] bootloader usage @tehn
-- [ ] calibration commands @tehn
+- [x] bootloader usage @tehn
+- [x] calibration commands @tehn
 - [ ] crowlib functions & tables (objects) @trentgill
 
 help section
@@ -44,7 +44,8 @@ help section
 - [ ] update `ii` in max/m4l @dndrks
 - [ ] investigate calibration @tehn @trentgill
 - [ ] midi @trentgill
-- [ ] norns ii get functions, w/ section @tehn
+- [x] norns ii get functions, w/ section @tehn
+- [ ] norns update ii names
 
 # misc
 
