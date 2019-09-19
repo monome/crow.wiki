@@ -41,11 +41,11 @@ help section
 # code
 
 - [x] update `ii` syntax @tehn
-- [ ] update `ii` in max/m4l @dndrks
+- [x] update `ii` in max/m4l @dndrks
 - [ ] investigate calibration @tehn @trentgill
 - [ ] midi @trentgill
 - [x] norns ii get functions, w/ section @tehn
-- [ ] norns update ii names
+- [x] norns update ii names
 
 # misc
 
