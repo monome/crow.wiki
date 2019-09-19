@@ -38,6 +38,7 @@ reference section:
 - [ ] default script ("not confusing" but also "intriguing for a while") @trentgill
 - [ ] small pack of scripts to include with druid @trentgill
 - [ ] release norns update with crow support @tehn
+- [ ] set of updates for some norns scripts to use crow as output: awake, earthsea, playfair
 
 # code
 
