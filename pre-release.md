@@ -7,9 +7,11 @@
 
 # documentation
 
+- [ ] proof / publish
+
 https://github.com/monome/docs/tree/crow/docs/crow
 
-overview explanation of functionality / concept. process README into sections. @tehn @dndrks
+- [x] overview explanation of functionality / concept. process README into sections. @tehn @dndrks
 
 4 main subsections:
 - [ ] norns: `rising` tutorials (sub-page) @tehn
