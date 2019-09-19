@@ -24,8 +24,7 @@ rising tutorials structure:
 2. Using inputs
 3. Controlling i2c devices
 4. Extended outputs (ASL)
-5. MIDI input
-(6. Timers) - standalone only
+(5. Timers) - standalone only
 
 reference section:
 - [x] bootloader usage @tehn
@@ -45,12 +44,13 @@ help section
 - [x] update `ii` syntax @tehn
 - [x] update `ii` in max/m4l @dndrks
 - [ ] investigate calibration @tehn @trentgill
-- [ ] midi @trentgill
+- [x] midi @trentgill
 - [x] norns ii get functions, w/ section @tehn
 - [x] norns update ii names
 
 # misc
 
+- [ ] final edit crow README
 - [ ] hardware test process @tehn
 - [x] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md @trentgill
 - [x] organize repos. maybe split crow max and m4l bits into its own repo. @tehn
