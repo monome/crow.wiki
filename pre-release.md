@@ -53,6 +53,6 @@ help section
 
 - [ ] hardware test process @tehn
 - [x] comb dev docs, make sure they are fresh: https://github.com/monome/crow/blob/master/readme-development.md @trentgill
-- [ ] organize repos. maybe split crow max and m4l bits into its own repo. @tehn
+- [x] organize repos. maybe split crow max and m4l bits into its own repo. @tehn
 - [ ] development roadmap @trentgill
 - [ ] beta testing? phil, greg, sam @tehn
