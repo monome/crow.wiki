@@ -19,19 +19,19 @@ https://github.com/monome/docs/tree/crow/docs/crow
 - [ ] m4l: quick overview of devices, how-to-install @dndrks
 - [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page) @trentgill @tehn
 
-rising tutorials structure:
-1. Setting outputs
-2. Using inputs
-3. Controlling i2c devices
-4. Extended outputs (ASL)
-(5. Timers) - standalone only
+> rising tutorials structure:
+> 1. Setting outputs
+> 2. Using inputs
+> 3. Controlling i2c devices
+> 4. Extended outputs (ASL)
+> 5. (Timers - standalone only)
 
 reference section:
 - [x] bootloader usage @tehn
 - [x] calibration commands @tehn
 - [ ] crowlib functions & tables (objects) @trentgill
 
-help section
+- [x] help section
 
 # content
 
