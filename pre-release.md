@@ -15,8 +15,8 @@ https://github.com/monome/docs/tree/crow/docs/crow
 
 4 main subsections:
 - [ ] norns: `rising` tutorials (sub-page) @tehn
-- [ ] max: .maxhelp is primary documentation. how-to-install doc. @dndrks
-- [ ] m4l: quick overview of devices, how-to-install @dndrks
+- [x] max: .maxhelp is primary documentation. how-to-install doc. @dndrks
+- [x] m4l: quick overview of devices, how-to-install @dndrks
 - [ ] standalone: `rising` tutorials. how-to-setup. show two-panel terminal with editor+druid. (sub-page) @trentgill @tehn
 
 > rising tutorials structure:
