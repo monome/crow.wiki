@@ -29,7 +29,7 @@ https://github.com/monome/docs/tree/crow/docs/crow
 reference section:
 - [x] bootloader usage @tehn
 - [x] calibration commands @tehn
-- [ ] crowlib functions & tables (objects) @trentgill
+- [x] crowlib functions & tables (objects) @trentgill
 
 - [x] help section
 
