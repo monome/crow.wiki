@@ -35,7 +35,7 @@ reference section:
 
 # content
 
-- [ ] default script ("not confusing" but also "intriguing for a while") @trentgill
+- [x] default script ("not confusing" but also "intriguing for a while") @trentgill
 - [ ] small pack of scripts to include with druid @trentgill
 - [ ] release norns update with crow support @tehn
 - [ ] set of updates for some norns scripts to use crow as output: awake, earthsea, playfair
@@ -44,7 +44,7 @@ reference section:
 
 - [x] update `ii` syntax @tehn
 - [x] update `ii` in max/m4l @dndrks
-- [ ] investigate calibration @tehn @trentgill
+- [x] investigate calibration @tehn @trentgill
 - [x] midi @trentgill
 - [x] norns ii get functions, w/ section @tehn
 - [x] norns update ii names
