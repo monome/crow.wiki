@@ -1,7 +1,7 @@
 # media
 
-- [ ] photos @tehn
-- [ ] video @tehn
+- [x] photos @tehn
+- [x] video @tehn
 - [ ] small printed doc explaining default script, with web address for manual @trentgill
 - [ ] short performance vids @tehn @trentgill @dndrks
 
