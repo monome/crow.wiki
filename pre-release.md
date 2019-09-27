@@ -30,7 +30,6 @@ reference section:
 - [x] bootloader usage @tehn
 - [x] calibration commands @tehn
 - [x] crowlib functions & tables (objects) @trentgill
-
 - [x] help section
 
 # content
