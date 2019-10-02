@@ -23,3 +23,11 @@ For example, if you like to use a specific app on your laptop for live-coding, p
 ### Can crow make sound?
 
 Not currently. You *can* tell it to run very fast LFO's from its outlets, into audio rate, but this creates instability. For the best experience with crow, consider its outputs to be control-rate generators.
+
+### What is crow's sample rate?
+
+crow internally generates signals at 48kHz (though the user doesn’t have direct access to these samples). crow reads inputs at 1.5kHz.
+
+### Can I control two or more crows at the same time from norns or M4L?
+
+Not currently, though it is being actively explored. Both norns and the M4L toolkit communicate with one crow at a time, though you *can* read the two inputs, transmit data over i2c, **and** control all four outputs on a single crow simultaneously.
