@@ -16,7 +16,11 @@ Using one of these tools, though, you could:
 
 ### Can I use [x thing] to control crow?
 
-Since crow uses a specific communication syntax, it requires some sort of layer between the thing you want to use to control crow and crow itself.
+Since crow uses a specific communication syntax, it requires some sort of layer between the thing you want to use to control crow and crow itself. Right now, you can use any of these to have immediate fun with crow:
+- norns
+- Druid
+- Max
+- Max for Live
 
 For example, if you like to use a specific app on your laptop for live-coding, plugging crow into your laptop while running the app will not suddenly translate MIDI to CV. crow won't even show up as a "MIDI device." However, you *could* use the [crow] Max object's help file to package a translator between them. Or you could route the MIDI from your live-coding app into Ableton Live 9/10 Suite and use the Max for Live toolkit to perform this translation.
 
