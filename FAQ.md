@@ -2,11 +2,15 @@ A collection of FAQ, to supplement the existing documentation.
 
 ### What does it mean that crow is "event-based"?
 
-crow is a blank slate, so it requires instructions to know what you’d like it to do at any given moment. You can automate these instructions by telling crow “please emit 3.33 volts from your first output.” crow is designed to listen to a specific scripting syntax. Messages to crow must fit a format that crow expects, e.g.:
+crow is a blank slate, so it requires instructions to know what you’d like it to do at any given moment. Let's say you want to send voltage from crow's first output to a filter's cutoff frequency. You can automate this instruction by telling crow “please emit 3.33 volts from your first output.” crow is designed to listen to a specific scripting syntax.
+
+Messages to crow must fit a format that crow expects, e.g.:
 
 `crow.output[1].volts = 3.33`
 
 This command tells crow “please emit 3.33 volts from your first output”. There are currently a few things that know how to talk to crow (norns, druid, and the Max/M4L toolkit), but this is certainly not a widely adopted standard.
+
+[Documentation of this syntax is in progress](https://monome.org/docs/crow/reference/).
 
 Using one of these tools, though, you could:
 - live-code it through Druid, typing instructions to crow in real time
