@@ -10,7 +10,7 @@ This command tells crow “please emit 3.33 volts from your first output”. The
 
 Using one of these tools, though, you could:
 - live-code it through Druid, typing instructions to crow in real time
-- create a Max patch that send these instructions to crow on demand / as a sequence of events (a version of live-coding without the command line)
+- create a Max patch that sends these instructions to crow on demand / as a sequence of events (a version of live-coding without the command line)
 - write a norns app that tells crow to wait for triggers at its inputs to create different types of LFOs
 - you can upload a full script to crow so that it knows what it’s meant to do when it's not connected to a computer or norns, and it would just await external triggers (like control voltage at its inputs)
 
