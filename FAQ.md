@@ -40,9 +40,9 @@ crow internally generates signals at 48kHz (though the user doesn’t have direc
 
 Not currently, though it is being actively explored. Both norns and the M4L toolkit communicate with one crow at a time, though you *can* read the two inputs, transmit data over i2c, **and** control all four outputs on a single crow simultaneously.
 
-### What the heck are pull-ups and what do I need to know about them in order to use crow?
+### What the heck are pull-ups + i2c and what do I need to know about them in order to use crow?
 
-Pull-ups are resistors on i2c-enabled (or, ii) devices (like crow, Teletype, Ansible, Just Friends, w/). They help control the flow of data as well as direct a bit of power. A "bus" requires only one device to have it's pull-ups enabled in order for data and power to flow correctly. crow's pull-ups are off by default.
+Pull-ups are resistors on [i2c-enabled](https://llllllll.co/t/a-users-guide-to-i2c/19219) (or, ii) devices (like crow, Teletype, Ansible, Just Friends, w/). They help control the flow of data as well as direct a bit of power. A "bus" requires only one device to have it's pull-ups enabled in order for data and power to flow correctly. crow's pull-ups are off by default.
 
 If you are connecting crow to another i2c-enabled device *without* a powered-bus between them (eg. if you're connecting crow directly to the i2c connector on Just Friends), then you need to enable crow's pull-ups in order for messages to pass between the two. You can do this through a variety of methods:
 - in your norns script, specify: `crow.ii.pullup(true)`
