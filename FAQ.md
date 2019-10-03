@@ -62,3 +62,11 @@ If you accidentally enable crow's pull-ups, they will remain that way until you 
 - in Max, send the [crow] object a `tell_crow ii.pullup(false)` message
 
 nb. There is no real damage risked by enabling pull-ups when you don't need to. You'd need 4+ crows chained together in order to make a potential mess of things. Messages simply will not pass between devices, which will lead to frustration.
+
+### How large a script can I store on crow in standalone?
+Currently, 8kB.
+
+### How large a script can I build in Druid?
+Currently, 2kB.
+
+This PR https://github.com/monome/crow/pull/193 would bring the maximum "run" size to be 8kB in line with the maximum upload size.
