@@ -64,7 +64,18 @@ If you accidentally enable crow's pull-ups, they will remain that way until you 
 nb. There is no real damage risked by enabling pull-ups when you don't need to. You'd need 4+ crows chained together in order to make a potential mess of things. Messages simply will not pass between devices, which will lead to frustration.
 
 ### How large a script can I store on crow in standalone?
-Currently, 8kB.
+Currently, 8kB =~400 lines of Lua.
+
+From Trent:
+>I’ve found most scripts I’ve created so far are <100 lines. Lua may be less terse than Teletype, but it has far greater capacity for abstraction. The crow library leverages this to provide many complex features with terse syntax.
+
+eg. 3 lines that create an ADSR envelope triggered by input 1 and sent to output 1:
+
+```
+output[1].action = adsr()
+input[1].change = function(s) output[1](s) end
+input[1].mode = 'change'
+```
 
 ### How large a script can I build in Druid?
 Currently, 2kB.
