@@ -5,7 +5,7 @@ A collection of FAQ, to supplement the existing documentation.
 i2c is a communication protocol - it’s a way for devices to talk to each other, like MIDI or USB. In the monome ecosystem (where i2c is sometimes also referred to as “ii”), i2c provides a convenient way to send commands/data between modules. In some situations reducing what could be many patch-cable connections down to a single i2c cable hidden behind the module. For example, crow can use i2c to send unique synthesis commands to Just Friends.
 
 #### Druid
-[Druid](https://github.com/monome/druid) is a small Python utility for communicating with crow, both for realtime interaction and the uploading of full scripts. It requires Python to be installed on your computer, to communicate to crow.
+[Druid](https://github.com/monome/druid) is a small Python utility for communicating with crow, both for realtime interaction and the uploading of full scripts. It requires Python to be installed on your computer.
 
 #### Lua
 Lua is a programming language known for it's flexibility to be embedded in applications. [norns](https://monome.org/norns/) uses Lua to allow the creation of scripts to express musical + artistic ideas. crow also speaks Lua, so it extends the norns ecosystem. Using Druid, you could upload a Lua script to crow -- in turn, crow would save this and perform the script without a computer attached.
