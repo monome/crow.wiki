@@ -1,5 +1,27 @@
 A collection of FAQ, to supplement the existing documentation.
 
+### Terms used in relation to crow
+#### i2c
+i2c is a communication protocol - it’s a way for devices to talk to each other, like MIDI or USB. In the monome ecosystem (where i2c is sometimes also referred to as “ii”), i2c provides a convenient way to send commands/data between modules. In some situations reducing what could be many patch-cable connections down to a single i2c cable hidden behind the module. For example, crow can use i2c to send unique synthesis commands to Just Friends.
+
+#### Druid
+[Druid](https://github.com/monome/druid) is a small Python utility for communicating with crow, both for realtime interaction and the uploading of full scripts. It requires Python to be installed on your computer, to communicate to crow.
+
+#### Lua
+Lua is a programming language known for it's flexibility to be embedded in applications. [norns](https://monome.org/norns/) uses Lua to allow the creation of scripts to express musical + artistic ideas. crow also speaks Lua, so it extends the norns ecosystem. Using Druid, you could upload a Lua script to crow -- in turn, crow would save this and perform the script without a computer attached.
+
+#### A/S/L
+A Slope Language -- the unique syntax developed for crow to describe voltage control events. For example, a sawtooth ramp could be described as starting at 5.0 V and falling to 0.0 V over a period of a second, then looping:
+
+```
+output[1].action =
+    loop{ to( 5.0, 0.0 )
+        , to( 0.0, 1.0 )
+        }
+```
+
+[Learn more here](https://github.com/monome/crow#output-library--asl).
+
 ### What does it mean that crow is "event-based"?
 
 crow is a blank slate, so it requires instructions to know what you’d like it to do at any given moment. Let's say you want to send voltage from crow's first output to a filter's cutoff frequency. You can automate this instruction by telling crow “please emit 3.33 volts from your first output.” crow is designed to listen to a specific scripting syntax.
