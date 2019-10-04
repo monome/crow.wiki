@@ -13,7 +13,7 @@ Lua is a programming language known for it's flexibility to be embedded in appli
 #### A/S/L
 A Slope Language -- the unique syntax developed for crow to describe voltage control events. For example, a sawtooth ramp could be described as starting at 5.0 V and falling to 0.0 V over a period of a second, then looping:
 
-```
+```lua
 output[1].action =
     loop{ to( 5.0, 0.0 )
         , to( 0.0, 1.0 )
@@ -96,7 +96,7 @@ From Trent:
 
 eg. 3 lines that create an ADSR envelope triggered by input 1 and sent to output 1:
 
-```
+```lua
 output[1].action = adsr()
 input[1].change = function(s) output[1](s) end
 input[1].mode = 'change'
