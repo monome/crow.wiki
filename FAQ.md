@@ -63,6 +63,9 @@ If you accidentally enable crow's pull-ups, they will remain that way until you 
 
 nb. There is no real damage risked by enabling pull-ups when you don't need to. You'd need 4+ crows chained together in order to make a potential mess of things. Messages simply will not pass between devices, which will lead to frustration.
 
+### Is crow's status as an [i2c leader or follower](https://github.com/monome/crow#leading-the-i2c-bus) automatic or configurable?
+It’s automatic, but only leader is currently working. Basically crow is always following (ie listening), until it executes a leader-command, at which point it attempts to lead the bus. Once that command / query is complete, it returns to follower mode.
+
 ### How large a script can I store on crow in standalone?
 Currently, 8kB =~400 lines of Lua.
 
