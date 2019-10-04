@@ -8,7 +8,7 @@ i2c is a communication protocol - it’s a way for devices to talk to each other
 [Druid](https://github.com/monome/druid) is a small Python utility for communicating with crow, both for realtime interaction and the uploading of full scripts. It requires Python to be installed on your computer.
 
 #### Lua
-Lua is a programming language known for it's flexibility to be embedded in applications. [norns](https://monome.org/norns/) uses Lua to allow the creation of scripts to express musical + artistic ideas. crow also speaks Lua, so it extends the norns ecosystem. Using Druid, you could upload a Lua script to crow -- in turn, crow would save this and perform the script without a computer attached.
+Lua is a programming language known for its flexibility to be embedded in applications. [norns](https://monome.org/norns/) uses Lua to allow the creation of scripts to express musical + artistic ideas. crow also speaks Lua, so it extends the norns ecosystem. Using Druid, you could upload a Lua script to crow -- in turn, crow would save this and perform the script without a computer attached.
 
 #### A/S/L
 A Slope Language -- the unique syntax developed for crow to describe voltage control events. For example, a sawtooth ramp could be described as starting at 5.0 V and falling to 0.0 V over a period of a second, then looping:
