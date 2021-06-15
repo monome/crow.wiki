@@ -1,1 +1,0 @@
-moved to https://monome.org/docs/crow/faq/
