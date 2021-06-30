@@ -1,6 +1,11 @@
 # crow v3
 
-/// tracking this for details: https://github.com/monome/crow/pull/376/commits
+A massive update of quality & quantity! Version 3 brings a great deal of new functionality, while solving some bugs & making the ecosystem more robust.
+
+Updating your firmware is now easier than ever, but first you need to [update druid](https://monome.org/docs/crow/druid/#update) (hint: `pip3 install --upgrade monome-druid`).
+
+Once druid is updated, with your crow connected simply type `druid firmware` and you'll witness your crow's evolution.
+
 
 ## ASL2
 
@@ -150,5 +155,22 @@ While recalibration isn't something you should need to do, if you're interested 
 
 - userscript storage increased to 16k (doubled!)
 - massive RAM optimization (this means more clocks, tables, etc at runtime)
-- ii follower mode
-- TODO (?)
+- ii follower mode on TT (requires TT v4.0)
+
+
+# druid
+
+Alongside this new firmware release we have some new features in druid:
+
+- pydfu-based crow firmware updater, auto-fetches from git release @tehn
+- websocket server at port 6666 for sending commands directly to crow (ie, line execution from editor) @csboling
+- command autocomplete + input captures @csboling
+- filename autocompletion @csboling
+
+## websocket commands
+
+You can now send commands to crow via druid remotely, such as through your text editor with some additional configuration. Check out the [reference](https://monome.org/docs/crow/druid/#websockets), but here's a snippet for attaching a hotkey to `vim` (requires you first install `websocat`):
+
+```
+map <C-\> :silent .w !websocat ws://localhost:6666 -1<CR>
+```
