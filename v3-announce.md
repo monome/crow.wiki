@@ -8,8 +8,6 @@
 
 A new asllib action `oscillate` is available:
 
-```
-
 
 Note: `n2v`, `negate` and `clamp` are removed (as they can be replaced with native math operations, or asl constructs. This may break some rare scripts (notably `n2v` was used frequently in non-asl code. It can be replaced with a divide-by-12).
 
