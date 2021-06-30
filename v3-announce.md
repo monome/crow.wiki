@@ -1,0 +1,110 @@
+# crow v3
+
+/// tracking this for details: https://github.com/monome/crow/pull/376/commits
+
+## ASL (2)
+
+"a slope language" now runs at audio rate, allowing for sample-accurate timings and oscillation up to 24k.
+
+A new asllib action `oscillate` is available:
+
+```
+
+
+Note: `n2v`, `negate` and `clamp` are removed (as they can be replaced with native math operations, or asl constructs. This may break some rare scripts (notably `n2v` was used frequently in non-asl code. It can be replaced with a divide-by-12).
+
+### dyn
+
+`dyn`, short for Dynamic, is useful for naming ASL arguments so that they can be updated by a script, without restarting the ASL.
+
+```
+-- create an lfo with a dynamic height, starting at 3V
+output[1]( loop{ to( dyn{height=3}, 1)
+               , to( 0, 1)
+               }
+)
+
+output[1].dyn.height = 1 -- update height of LFO to 1V
+-- note: this will take effect at the next repetition
+```
+
+Dynamic vars can be used anywhere in the ASL, either in a `to()` call, or as a predicate value (eg. `asl._if`).
+
+Additionally, all asllib functions may take `dyn` values as variables. For example:
+
+```
+-- an lfo whose speed can be changed at runtime
+output[2]( lfo( dyn{speed=0.1} ) )
+```
+
+### mutate
+
+## sequins
+
+## public
+
+Public variables are the automatic method for exposing crow variables to a connected USB host device. Public variables are kept synchronized across both devices and may be modified by either device.
+
+[reference](https://monome.org/docs/crow/reference/#public)
+
+
+## clock
+
+A new `clock` system has been implemented which parallels the norns system. This means crow now can have a ton of additional time-based functionality beyond `metro` using the norns-familiar `sync` and `sleep` methods. See the [clock reference](https://monome.org/docs/crow/reference/#clock) for the full syntax.
+
+
+## input and output
+
+### just intonation support
+
+Two new global functions `justvolts` and `just12` for converting from fractions (ie floats) to their volts, or 12TET representation.
+They have the same signature `justX( notex, offset)`. `notex` can be a single fraction which returns a converted value, or it can be a table of fractions which will return a new table with each element converted. offset is an optional argument which expects a single fraction acting as a just-transposition to `notex`. From my reading this seems like the way to handle key-modulation (open to other ideas here).
+
+```
+justvolts(1/1) -> 0.0
+justvolts(3/2) -> 0.5849625
+justvolts(1/4) -> -2.0 -- notes can be outside the 1/1 .. 2/1 range
+
+just12(1/1) -> 0.0
+just12(3/2) -> 7.019549
+just12(3/2, 9/8) -> 9.058649 is 3/2 offset by 9/8
+
+just12{1/1,3/2,7/4} -> {0.0, 7.019549, 9.688259} -- table call returns a new table
+```
+
+Output scale is used like so:
+
+```
+output[1].scale({1/1,3/2,11/8}, 'ji') -- a third optional arg sets volts/octave, so you can still use 1v2/octave if you want
+```
+
+Note the use of `ji` where you normally put the temperament. This calls `just12` under the hood, but is slightly better than doing it manually because it enforces some default behavior.
+
+Input scale is similar to output, but uses the mode function call (like normal input quantizers):
+
+input[1].mode('scale', {3/2, 9/8, 5/4}, 'ji') -- again last arg (v/8 scaling) is optional & omitted in this example
+
+### input frequency detection mode
+
+The new input mode `freq` is short for frequency tracker. It functions the same as `stream` & `volume` modes, but returns values representing the frequency of an attached oscillation. ie: `input[b].mode("freq")`
+
+Also available is a new function `hztovolts` which is based on the same absolute freq range as just-friends, w/syn, etc. This is especially handy if you want to track a frequency input and control a module over `ii`, or even to take an input frequency and send it to an output as a voltage (so it can be doubled by another oscillator). This would be especially interesting if the output had a `.scale` applied, and in volts space, adding an offset becomes a direct transposition.
+
+### misc
+
+- output voltage query now returns shaped and scaled value, as seen at the jack
+- output scale syntax now allows `output[n].scale = {note list}`
+
+
+## calibrate
+
+The calibration system has been overhauled, giving direct access to the scale and offset values per input and output channel along with the ability to save the current configuration to flash.
+
+While recalibration isn't something you should need to do, if you're interested check out the [reference](https://monome.org/docs/crow/reference/#cal)
+
+
+## assorted improvements and fixes
+
+- userscript storage increased to 16k (doubled!)
+- massive RAM optimization (this means more clocks, tables, etc at runtime)
+- ii follower mode
