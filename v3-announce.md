@@ -2,7 +2,9 @@
 
 /// tracking this for details: https://github.com/monome/crow/pull/376/commits
 
-## ASL (2)
+## ASL2
+
+TODO
 
 "a slope language" now runs at audio rate, allowing for sample-accurate timings and oscillation up to 24k.
 
@@ -26,22 +28,63 @@ output[1].dyn.height = 1 -- update height of LFO to 1V
 -- note: this will take effect at the next repetition
 ```
 
-Dynamic vars can be used anywhere in the ASL, either in a `to()` call, or as a predicate value (eg. `asl._if`).
-
-Additionally, all asllib functions may take `dyn` values as variables. For example:
+Dynamic vars can be used anywhere in the ASL, either in a `to()` call, or as a predicate value (eg. `asl._if`). Furthermore, asllib functions may take `dyn` values as variables. For example:
 
 ```
 -- an lfo whose speed can be changed at runtime
 output[2]( lfo( dyn{speed=0.1} ) )
 ```
 
-### mutate
+Mutations can be attached to any `dyn` which are executed each time the asl accesses the value, for example:
+
+```
+-- ramp lfo, decelerating from 0.1 seconds to infinity
+output[1].action =
+  loop{ to(5, dyn{time=0.1}:step(0.1)) -- step performs addition / subtraction
+      , to(0, 0)
+      }
+-- the lfo will slow down by 0.1 seconds each time it repeats
+output[1].dyn.time = 0.1 -- reset the variable like a normal dyn
+```
+
+Available mutations are `step`, `mul`, and `wrap`. `wrap` is additionally useful for being able to keep a `dyn` within bounds when it is modified from other functions or the REPL. See the [reference](https://monome.org/docs/crow/reference/#dynamic-variables)
+
 
 ## sequins
+
+This new class connects data with "behaviors" which facilitate rapid building of sequencers and arpeggiators.
+
+```
+notes = sequins{0,2,4,6,7,9,11}
+
+print( notes() )    -- each time notes() is called it returns the next value
+                    -- 0 then 2 then 4 etc...
+```
+
+Sequins can be nested (effective for creating melodies):
+```
+s = sequins             -- save yourself some typing
+seq = s{1, 2, s{3, 4}}
+print( seq() )          -- 1, 2, 3, 1, 2, 4 ...
+```
+
+Step size can be set on initialization or on the fly:
+```
+seq = s{1,2,3,4,5}:step(2) -- seq() --> 1,3,5,2,4,1,...
+seq:step(1)                -- seq() --> 1,2,3,4...
+```
+
+Any datatype is allowed, ie `functionseq  = s{lfo, ar, pulse}` or `stringseq = s{"hello","goodbye"}`.
+
+See the [reference](https://monome.org/docs/crow/reference/#sequins) for the full range of capabilities.
+
+
 
 ## public
 
 Public variables are the automatic method for exposing crow variables to a connected USB host device. Public variables are kept synchronized across both devices and may be modified by either device.
+
+TODO
 
 [reference](https://monome.org/docs/crow/reference/#public)
 
@@ -106,3 +149,4 @@ While recalibration isn't something you should need to do, if you're interested 
 - userscript storage increased to 16k (doubled!)
 - massive RAM optimization (this means more clocks, tables, etc at runtime)
 - ii follower mode
+- TODO (?)
