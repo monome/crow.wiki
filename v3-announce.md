@@ -4,11 +4,11 @@
 
 ## ASL2
 
-TODO
+/// VIDEO
 
 "a slope language" now runs at audio rate, allowing for sample-accurate timings and oscillation up to 24k.
 
-A new asllib action `oscillate` is available:
+A new asllib action `oscillate` is available: `output[n].action = oscillate(freq)`
 
 
 Note: `n2v`, `negate` and `clamp` are removed (as they can be replaced with native math operations, or asl constructs. This may break some rare scripts (notably `n2v` was used frequently in non-asl code. It can be replaced with a divide-by-12).
@@ -51,6 +51,8 @@ Available mutations are `step`, `mul`, and `wrap`. `wrap` is additionally useful
 
 
 ## sequins
+
+//// VIDEO
 
 This new class connects data with "behaviors" which facilitate rapid building of sequencers and arpeggiators.
 
